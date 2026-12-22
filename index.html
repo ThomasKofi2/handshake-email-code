@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Prototype: confirm a personal email with a code</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Schibsted+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div class="protobar">
+  <strong>Prototype with made-up data</strong>
+  <div class="switch" role="group" aria-label="Version to try">
+    <button type="button" data-action="mode" data-mode="today">Today</button>
+    <button type="button" data-action="mode" data-mode="new">My version</button>
+  </div>
+</div>
+<div class="shell">
+  <nav class="side" aria-label="Main" id="nav"></nav>
+  <div class="center">
+    <header class="top">
+      <div class="search" aria-hidden="true"><svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 4.5 4.5"/></svg>Search Handshake</div>
+      <button class="avatar" type="button" data-action="settings" aria-label="Open settings" id="avatar"></button>
+    </header>
+    <main id="main"></main>
+  </div>
+  <aside class="inbox" id="inbox" aria-label="Demo inbox"></aside>
+</div>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<script src="data.js"></script>
+<script src="api.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
