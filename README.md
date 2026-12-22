@@ -2,7 +2,7 @@
 
 A prototype of one change to Handshake's student Settings. **It uses made-up data and is not made by or connected to Handshake.**
 
-Live link: PASTE-YOUR-LIVE-LINK-HERE
+Live link: https://thomaskofi2.github.io/handshake-email-code/
 
 ## The problem
 
