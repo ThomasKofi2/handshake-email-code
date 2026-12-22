@@ -261,7 +261,7 @@ setInterval(() => {
   b.textContent = left > 0 ? `Send a new code in ${left}s` : "Send a new code";
 }, 500);
 
-$("nav").innerHTML = `<div class="word">Handshake</div>` + NAV.map(([label, paths]) =>
-  `<button type="button" data-action="outside">${icon(paths)}<span>${label}</span></button>`).join("");
+$("nav").innerHTML = `<div class="word">Handshake</div>` + NAV.map((group) =>
+  `<div class="group">${group.map((item) => `<button type="button" class="${item.phone ? "" : "wide"}" data-action="outside" aria-label="${item.label}">${icon(item.icon)}<span>${item.label}</span>${item.tag ? `<em>${item.tag}</em>` : ""}</button>`).join("")}</div>`).join("");
 $("avatar").textContent = STUDENT.initials;
 render();
